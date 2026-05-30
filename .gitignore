@@ -1,0 +1,30 @@
+# Database
+weather_hyperlocal.db
+weather_hyperlocal.db-journal
+
+# Secrets & Config
+.env
+
+# Models (except the active bias corrector)
+models/*
+!models/bias_correctors.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Streamlit
+.streamlit/
+
+# Output images/plots
+*.png
+temp.png
+
+# Local IDEs / Sandbox Cache
+.antigravitycli/
+.gemini/
+.vscode/
+.idea/
